@@ -12,5 +12,4 @@ Colors:
 * #2DEF96  
 * #67907B 
 
-
-![Video View](https://www.dropbox.com/home/SME%20kursLitteratur/SmartCar?preview=Drive-SmartCar.psd)
+![Video View](http://puu.sh/ndstG/3905b7eaf5.png)
