@@ -4,10 +4,10 @@ Layout Elements Used:
 Relative Layout
 
 Colors:
-#203448 
-#DBDCDC  
-#B5B4B4  
-#535558  
-#282829  
-#2DEF96  
-#67907B 
+* #203448 
+* #DBDCDC  
+* #B5B4B4  
+* #535558  
+* #282829  
+* #2DEF96  
+* #67907B 
