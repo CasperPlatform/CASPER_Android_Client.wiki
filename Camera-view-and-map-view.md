@@ -1,0 +1,1 @@
+Page for camera view and map view
