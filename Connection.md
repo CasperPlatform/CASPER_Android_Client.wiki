@@ -13,7 +13,6 @@ We use a number of Protocolls to transfer data between the client and server, on
     public long getNumberFromBytes(byte[] bytes){
         int first,second,third,forth;
         long result;
-
         first =  0x000000FF & (int)bytes[0];
         second = 0x000000FF & (int)bytes[1];
         third =  0x000000FF & (int)bytes[2];
