@@ -5,7 +5,8 @@ There are three levels of connections between the client and the server.
 
 We use a number of Protocolls to transfer data between the client and server, one common practice is to use Uint ( unsigned integers) these are not supported in Java, this makes a problem for the Android client and has to be fixed using a workaround.
 
->    /**
+>    
+     /**
      * Takes a Bytearray and converts it to an "unsigned int" represented in Java by a long
      * @param bytes
      * @return
