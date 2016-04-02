@@ -1,5 +1,5 @@
 There are three levels of connections between the client and the server.
-* HTTP
+* [HTTP](https://github.com/SEMT2Group1/CASPER_Android_Client/wiki/REST)
 * [TCP Socket](https://github.com/SEMT2Group1/CASPER_Android_Client/wiki/TCP-Socket)
 * [UDP Socket](https://github.com/SEMT2Group1/CASPER_Android_Client/wiki/UDP-Socket)
 
