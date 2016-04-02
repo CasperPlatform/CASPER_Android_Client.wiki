@@ -1,6 +1,6 @@
 There are three levels of connections between the client and the server.
 * HTTP
-* TCP Socket
+* [TCP Socket](https://github.com/SEMT2Group1/CASPER_Android_Client/wiki/TCP-Socket)
 * [UDP Socket](https://github.com/SEMT2Group1/CASPER_Android_Client/wiki/UDP-Socket)
 
 We use a number of Protocolls to transfer data between the client and server, one common practice is to use Uint ( unsigned integers) these are not supported in Java, this makes a problem for the Android client and has to be fixed using a workaround.
