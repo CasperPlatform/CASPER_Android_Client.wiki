@@ -1,1 +1,3 @@
-#Header Page for camera view
+#Page for camera view
+
+
